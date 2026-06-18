@@ -922,9 +922,9 @@ Passos para testar a mudança
 
 **Fernando Bluiz**
 
-- 📧 Email: bluizfernando720@gmail.com
-- 🐙 GitHub: [@seu-usuario](https://github.com/seu-usuario)
-- 💼 LinkedIn: [Fernando Bluiz](https://linkedin.com/in/seu-usuario)
+- 📧 Email: davinunescarvalho35@gmail.com
+- 🐙 GitHub: [davii13](https://github.com/davii13)
+- 💼 LinkedIn: [Davi Nunes Carvalho ](www.linkedin.com/in/davi-nunes-carvalho)
 
 ### Agradecimentos
 

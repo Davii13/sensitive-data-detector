@@ -1,0 +1,48 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de configuração
+.env
+.env.local
+*.log
+
+# Imagens processadas
+uploads/
+temp/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Credenciais do Google Cloud
+credentials.json
+*-key.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+htmlcov/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
